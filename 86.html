@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lam Hoai An - 86 Web</title>
+  <style>
+    /* Đặt toàn bộ trang full màn hình và bỏ khoảng cách mặc định */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Nền toàn trang dùng hình ảnh */
+    body {
+      background: url('avatar.png.') no-repeat center center fixed; /* hình nền */
+      background-size: cover; /* hình phủ kín màn hình */
+      display: flex; /* dùng flexbox để căn giữa nội dung */
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Hộp chứa nội dung chính */
+    .content-box {
+      background: rgba(255, 255, 255, 0.8); /* nền trắng trong suốt để nhìn rõ chữ */
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Tiêu đề chính */
+    h1 {
+      margin: 0;
+      color: #222;
+    }
+
+    /* Đoạn mô tả */
+    p {
+      margin-top: 10px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hộp hiển thị nội dung nằm trên nền ảnh -->
+  <div class="content-box">
+    <h1>Lam Hoai An</h1>
+    <p>TRUST ME BRO, WATCH 86.</p>
+  </div>
+</body>
+</html>
